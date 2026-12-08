@@ -129,6 +129,12 @@ Postman and Open Collection request collections.
 - [Epic Online Services Web Achievements Stats API](https://apis.io/collections/epic-games/open-epic-games-stats-api/)
 - [Epic Online Services Web Achievements TitleStorage API](https://apis.io/collections/epic-games/open-epic-games-titlestorage-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Epic Games API Rules](https://apis.io/rules/epic-games/epic-games-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -171,24 +177,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://dev.epicgames.com/docs/web-api-ref)
 - [Support](https://www.epicgames.com/help)
 - [Blog](https://www.unrealengine.com/blog)
+- [Security](https://hackerone.com/epicgames)
 - [Terms of service](https://store.epicgames.com/en-US/eula)
 - [Privacy policy](https://www.epicgames.com/site/en-US/privacypolicy)
 - [GitHub](https://github.com/EpicGames)
 
 ## API Evangelist rating
 
-**Kin Score 40.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 45.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 42.9 |
-| Contract governance | 0.0 |
-| Operational transparency | 18.4 |
+| Contract quality | 48.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 64.3 |
-| Access clarity | 26.3 |
+| Access clarity | 34.0 |
 
-**Agent readiness 22.4** — agent-aware
+**Agent readiness 22.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -213,6 +220,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
